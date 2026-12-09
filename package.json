@@ -38,7 +38,7 @@
   "engines": {
     "runtime": {
       "name": "node",
-      "version": "^26.14.0",
+      "version": "^26.15.0",
       "onFail": "download"
     }
   }
