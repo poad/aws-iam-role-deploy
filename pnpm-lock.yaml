@@ -205,8 +205,8 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(vitest@5.1.2)
       aws-cdk:
-        specifier: ^2.1151.0
-        version: 2.1151.0
+        specifier: ^2.1152.0
+        version: 2.1152.0
       jiti:
         specifier: ^2.7.0
         version: 2.7.0
@@ -977,8 +977,8 @@ packages:
       - yaml
       - mime-types
 
-  aws-cdk@2.1151.0:
-    resolution: {integrity: sha512-4oR/AQfajnFs5x69z/u6qgsimrG9Wv5feqjCqnhIbdojRqJKnAJBW8lqFgV/+7BWfptKlZyByM/3f33Dgy0D0A==}
+  aws-cdk@2.1152.0:
+    resolution: {integrity: sha512-3L3p2C0FC62rejd9jbJpPaUVxzrSMzCfDdCpNVe7JmNnxWfNfX+lwca9YIqEH7CJJaXXUnBmpvx6GHxM6QxDrQ==}
     engines: {node: '>= 22.0.0'}
     hasBin: true
 
@@ -1308,8 +1308,8 @@ packages:
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
 
-  tinybench@6.2.5:
-    resolution: {integrity: sha512-b/8GRMdnY4cqkfCLyaFpTGIv1qwfi3oT0mWaepwT++6Z/ZrYehNfZZ2JDKVLKGhNoEkS3IIB1ELtCT0XS5DtOA==}
+  tinybench@6.2.6:
+    resolution: {integrity: sha512-0VTuwLCnhglnPcrN1N4QAE2OIjYP25YJy6/o5YEYG6I9vrJ+z60WX4tLgozOyxo4M5P0XwLO/SnwPfH+mlR/Yg==}
     engines: {node: '>=20.0.0'}
 
   tinyexec@1.6.0:
@@ -1828,7 +1828,7 @@ snapshots:
       '@aws-cdk/cloud-assembly-schema': 55.7.0
       constructs: 10.8.1
 
-  aws-cdk@2.1151.0: {}
+  aws-cdk@2.1152.0: {}
 
   chai@6.3.0: {}
 
@@ -2034,7 +2034,7 @@ snapshots:
 
   std-env@4.3.0: {}
 
-  tinybench@6.2.5: {}
+  tinybench@6.2.6: {}
 
   tinyexec@1.6.0: {}
 
@@ -2105,7 +2105,7 @@ snapshots:
       obug: 3.0.0
       picomatch: 4.0.7
       std-env: 4.3.0
-      tinybench: 6.2.5
+      tinybench: 6.2.6
       tinyexec: 1.6.0
       tinyglobby: 0.2.17
       vite: 8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)
